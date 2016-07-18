@@ -1,10 +1,9 @@
 **Getting Started**
 
-Portal CMS is a new technology and is a work in progress at the moment, it should not yet be used for Production sites.
+We have worked hard to make sure that getting start with Portal CMS requires as little effort as possible. 
 
-To get started follow the below steps.
+To get PortalCMS Running on your development environment or web server please follow the instructions below. 
 
-1. Download the Source Code. Portal CMS is .NET based written in C# MVC using Entity Framework Code First.
-2. Configure a database connection in the Web.Config. Portal CMS is built to work on SQL Server.
-3. Run the Database Migrations in Portal.CMS.Entities to setup your database with the schema and seed data.
-4. Run the site and get going.
+1. Download the Source Code or use a CI tool to build it to your Web Server.
+2. Configure a SQL database connection in the Web.Config.
+3. Run the site. Entity framework will automatically create the database objects it needs the first time it loads.
