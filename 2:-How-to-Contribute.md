@@ -10,4 +10,4 @@ We welcome contributions towards Portal CMS from anybody. Learn more about what 
 
 3. Let us know that you are using Portal CMS and also provide us with feedback so we can continue to improve the technology. We will list websites built in Portal CMS on our promotional website, so you may even get some traffic out of it.
 
-4: Create Issues for Bugs you have found or feature enhancements. Please refer to the related topics on this Wiki for contributing to the Issues for Portal CMS.
+4. Create Issues for Bugs you have found or feature enhancements. Please refer to the related topics on this Wiki for contributing to the Issues for Portal CMS.
