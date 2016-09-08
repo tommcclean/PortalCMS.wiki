@@ -4,7 +4,7 @@ We welcome contributions towards Portal CMS from anybody. Learn more about what 
 
 ## What Contributions Can I Make?
 
-1. You can make Code contributions by reviewing the Issues list on this Repository, when you find an Issue you want to contribute towards simply Assign it to yourself and begin coding. To submit your code to the Portal CMS repository please create a branch off [MASTER] before you start and when you are finished create a Pull Request which will allow us to merge it back in.
+1. You can make code contributions by reviewing the Issues list on this Repository, when you find an Issue you want to contribute towards simply Assign it to yourself and begin coding. To submit your code to the Portal CMS repository please create a branch off [MASTER] before you start and when you are finished create a Pull Request which will allow us to merge it back in.
 
 2. You can also make Wiki contributions to improve the documentation for Portal CMS. If you struggled to complete any activities in the technology then maybe you could share your experiences in solving them with other users? Anybody can edit the Wiki.
 
