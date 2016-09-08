@@ -1,4 +1,4 @@
 **Useful Links**
 
-* [Promotional Website](Www.portalcms.online)
+* [Promotional Website](www.portalcms.online)
 * [Try Out Portal CMS](Www.portalcmsdemo.azurewebsites.net)
