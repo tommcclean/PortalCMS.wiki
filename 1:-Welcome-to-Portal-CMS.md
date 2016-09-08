@@ -6,9 +6,9 @@ Built in C# .NET MVC (4.X) Portal CMS is a great choice of technology to build a
 
 ## Learn More
 
-Find out more at the Portal CMS Promo Website: http://www.portalcms.online
-Try out Portal CMS in our Live Demo: http://portalcmsdemo.azurewebsites.net
-Fork this repository to get started today and get a website on-line in under an hour.
+* Find out more at the Portal CMS Promo Website: http://www.portalcms.online
+* Try out Portal CMS in our Live Demo: http://portalcmsdemo.azurewebsites.net
+* Fork this repository to get started today and get a website on-line in under an hour.
 
 ##Why Choose Portal CMS?
 
